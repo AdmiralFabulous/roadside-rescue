@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadside Rescue - Don't Get Stranded</title>
+    <style>
+        :root {
+            --bg-color: #0a1f0a;
+            --primary-color: #2ecc71;
+            --secondary-color: #145a32;
+            --text-color: #ffffff;
+            --accent-color: #e74c3c;
+        }
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            padding: 2rem;
+            text-align: center;
+            background: linear-gradient(to bottom, #050f05, var(--bg-color));
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 300;
+            color: #ccc;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background-color: var(--primary-color);
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            margin-top: 2rem;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .split-screen {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .split-screen > div {
+            flex: 1;
+            min-width: 300px;
+            padding: 2rem;
+            border-radius: 10px;
+        }
+        .problem {
+            background-color: #1a1a1a;
+            border-left: 5px solid var(--accent-color);
+        }
+        .solution {
+            background-color: var(--secondary-color);
+            border-left: 5px solid var(--primary-color);
+        }
+        .features {
+            text-align: center;
+        }
+        .feature-card {
+            background-color: rgba(255,255,255,0.05);
+            padding: 2rem;
+            margin: 1rem 0;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #333;
+            margin-top: 4rem;
+        }
+        input[type="email"] {
+            padding: 1rem;
+            border-radius: 5px;
+            border: none;
+            width: 300px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Don't Get Stranded. Get Connected.</h1>
+    <h2>The first community-powered network for roadside rescue and connectivity mapping.</h2>
+    <p>Free. Open Source. Safe.</p>
+    <a href="#" class="btn">Join the Beta (First 100 get Verified Status)</a>
+</header>
+
+<section class="split-screen">
+    <div class="problem">
+        <h3>The Old Way</h3>
+        <p>Waiting 3 hours for a tow truck.</p>
+        <p>Paying $200.</p>
+        <p>No signal.</p>
+        <p style="color: var(--accent-color); font-weight: bold;">PANIC.</p>
+    </div>
+    <div class="solution">
+        <h3>The Roadside Rescue Way</h3>
+        <p>Broadcasting a 'Flat Tyre' alert to 50 locals instantly.</p>
+        <p>Free help.</p>
+        <p>Knowing exactly where the signal is.</p>
+        <p style="color: var(--primary-color); font-weight: bold;">PEACE OF MIND.</p>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <h3>📡 Signal Hunters Wanted</h3>
+        <p>Help us map the cellular dead zones and public WiFi in your region. Earn reputation points and help travellers stay safe.</p>
+    </div>
+    <div class="feature-card">
+        <h3>🚗 Travel Together, Not For Profit</h3>
+        <p>Need a lift? Post a travel request. Offer a seat? Share the ride. Verified profiles keep it safe. No corporate fees.</p>
+    </div>
+</section>
+
+<footer>
+    <p>Join the movement.</p>
+    <form>
+        <input type="email" placeholder="Enter email to get notified">
+        <button type="submit" class="btn" style="margin-top: 0; padding: 1rem;">Notify Me</button>
+    </form>
+    <br>
+    <p>
+        <a href="#" style="color: #888;">Privacy Policy</a> | 
+        <a href="#" style="color: #888;">Open Source Code (GitHub)</a> | 
+        <a href="#" style="color: #888;">Contact Us</a>
+    </p>
+</footer>
+
+</body>
+</html>
