@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Roadside Rescue: Total NZ Gapless Grid</name>
+  <Style id="hex">
+    <PolyStyle><color>4D00FF55</color><fill>1</fill><outline>1</outline></PolyStyle>
+    <LineStyle><color>FF00FF55</color><width>1.2</width></LineStyle>
+  </Style>
+
+  <!-- ROW 1: FAR NORTH (-34.4S) -->
+  <Folder><name>Row 1: North Cape Area</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.15,-34.02 172.69,-34.28 172.69,-34.8 172.15,-35.06 171.61,-34.8 171.61,-34.28 172.15,-34.02</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.23,-34.02 173.77,-34.28 173.77,-34.8 173.23,-35.06 172.69,-34.8 172.69,-34.28 173.23,-34.02</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 2: NORTHLAND (-34.8S OFFSET) -->
+  <Folder><name>Row 2: Whangarei Corridor</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.69,-34.8 173.24,-35.06 173.24,-35.58 172.69,-35.84 172.14,-35.58 172.14,-35.06 172.69,-34.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.78,-34.8 174.33,-35.06 174.33,-35.58 173.78,-35.84 173.23,-35.58 173.23,-35.06 173.78,-34.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.87,-34.8 175.42,-35.06 175.42,-35.58 174.87,-35.84 174.32,-35.58 174.32,-35.06 174.87,-34.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 3: AUCKLAND/WAIKATO (-36.3S) -->
+  <Folder><name>Row 3: Auckland &amp; Waikato</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.33,-35.58 174.89,-35.84 174.89,-36.36 174.33,-36.62 173.77,-36.36 173.77,-35.84 174.33,-35.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.45,-35.58 176.01,-35.84 176.01,-36.36 175.45,-36.62 174.89,-36.36 174.89,-35.84 175.45,-35.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.57,-35.58 177.13,-35.84 177.13,-36.36 176.57,-36.62 176.01,-36.36 176.01,-35.84 176.57,-35.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 4: CENTRAL PLATEAU (-37.1S OFFSET) -->
+  <Folder><name>Row 4: Taupo, Taranaki &amp; East Cape</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.77,-36.36 174.34,-36.62 174.34,-37.14 173.77,-37.4 173.2,-37.14 173.2,-36.62 173.77,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.91,-36.36 175.48,-36.62 175.48,-37.14 174.91,-37.4 174.34,-37.14 174.34,-36.62 174.91,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.05,-36.36 176.62,-36.62 176.62,-37.14 176.05,-37.4 175.48,-37.14 175.48,-36.62 176.05,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.19,-36.36 177.76,-36.62 177.76,-37.14 177.19,-37.4 176.62,-37.14 176.62,-36.62 177.19,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>178.33,-36.36 178.9,-36.62 178.9,-37.14 178.33,-37.4 177.76,-37.14 177.76,-36.62 178.33,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 5: LOWER NORTH ISLAND (-37.9S) -->
+  <Folder><name>Row 5: Manawatu &amp; Hawke's Bay</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.34,-37.14 174.92,-37.4 174.92,-37.92 174.34,-38.18 173.76,-37.92 173.76,-37.4 174.34,-37.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.5,-37.14 176.08,-37.4 176.08,-37.92 175.5,-38.18 174.92,-37.92 174.92,-37.4 175.5,-37.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.66,-37.14 177.24,-37.4 177.24,-37.92 176.66,-38.18 176.08,-37.92 176.08,-37.4 176.66,-37.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.82,-37.14 178.4,-37.4 178.4,-37.92 177.82,-38.18 177.24,-37.92 177.24,-37.4 177.82,-37.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 6: WELLINGTON/NELSON (-38.7S OFFSET) -->
+  <Folder><name>Row 6: Wellington &amp; Marlborough</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.76,-37.92 174.36,-38.18 174.36,-38.7 173.76,-38.96 173.16,-38.7 173.16,-38.18 173.76,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.96,-37.92 175.56,-38.18 175.56,-38.7 174.96,-38.96 174.36,-38.7 174.36,-38.18 174.96,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.16,-37.92 176.76,-38.18 176.76,-38.7 176.16,-38.96 175.56,-38.7 175.56,-38.18 176.16,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.36,-37.92 177.96,-38.18 177.96,-38.7 177.36,-38.96 176.76,-38.7 176.76,-38.18 177.36,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 7: SOUTH ISLAND UPPER (-40.2S) -->
+  <Folder><name>Row 7: Nelson &amp; West Coast</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.16,-38.7 173.78,-38.96 173.78,-39.48 173.16,-39.74 172.54,-39.48 172.54,-38.96 173.16,-38.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.4,-38.7 175.02,-38.96 175.02,-39.48 174.4,-39.74 173.78,-39.48 173.78,-38.96 174.4,-38.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.92,-38.7 172.54,-38.96 172.54,-39.48 171.92,-39.74 171.3,-39.48 171.3,-38.96 171.92,-38.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 8: CANTERBURY (-41.8S OFFSET) -->
+  <Folder><name>Row 8: Alps &amp; Canterbury</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.3,-39.48 171.94,-39.74 171.94,-40.26 171.3,-40.52 170.66,-40.26 170.66,-39.74 171.3,-39.48</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.58,-39.48 173.22,-39.74 173.22,-40.26 172.58,-40.52 171.94,-40.26 171.94,-39.74 172.58,-39.48</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.86,-39.48 174.5,-39.74 174.5,-40.26 173.86,-40.52 173.22,-40.26 173.22,-39.74 173.86,-39.48</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 9: OTAGO (-43.4S) -->
+  <Folder><name>Row 9: Otago &amp; Fiordland</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.02,-41.82 170.69,-42.08 170.69,-42.6 170.02,-42.86 169.35,-42.6 169.35,-42.08 170.02,-41.82</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.36,-41.82 172.03,-42.08 172.03,-42.6 171.36,-42.86 170.69,-42.6 170.69,-42.08 171.36,-41.82</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.68,-41.82 169.35,-42.08 169.35,-42.6 168.68,-42.86 168.01,-42.6 168.01,-42.08 168.68,-41.82</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW 10: SOUTHLAND (-45.0S OFFSET) -->
+  <Folder><name>Row 10: Southland &amp; Stewart Island</name>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.01,-42.6 168.7,-42.86 168.7,-43.38 168.01,-43.64 167.32,-43.38 167.32,-42.86 168.01,-42.6</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>169.39,-42.6 170.08,-42.86 170.08,-43.38 169.39,-43.64 168.7,-43.38 168.7,-42.86 169.39,-42.6</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>166.63,-42.6 167.32,-42.86 167.32,-43.38 166.63,-43.64 165.94,-43.38 165.94,-42.86 166.63,-42.6</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+</Document>
+</kml>

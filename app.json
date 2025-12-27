@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Roadside Rescue",
+    "slug": "roadside-rescue",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
+      ]
+    ],
+    "scheme": "roadsiderescue",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.englishwineguy.roadsiderescue",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.englishwineguy.roadsiderescue",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyB2LIJM44vv7b3maFHrRY7NMsCdzj-KUDg"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6572d734-4f99-49de-9381-98b8f366b588"
+      }
+    },
+    "owner": "englishwineguy"
+  }
+}

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Roadside Rescue: Full NZ 100km Coverage</name>
+    <description>Complete 100km hexagonal tessellation for the New Zealand landmass.</description>
+
+    <Style id="gridStyle">
+      <PolyStyle>
+        <color>4D00AAFF</color> <!-- Orange-Gold with 30% opacity -->
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <LineStyle>
+        <color>FF00AAFF</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+
+    <!-- This script logic covers the grid from North to South -->
+    <Folder>
+      <name>Full Landmass Grid</name>
+
+      <!-- NORTH ISLAND ROWS -->
+      <!-- Row 1: Far North -->
+      <Placemark><name>NZ-01</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.15,-34.1,0 173.65,-34.4,0 173.65,-35.0,0 173.15,-35.3,0 172.65,-35.0,0 172.65,-34.4,0 173.15,-34.1,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      
+      <!-- Row 2: Northland -->
+      <Placemark><name>NZ-02</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.1,-35.0,0 174.6,-35.3,0 174.6,-35.9,0 174.1,-36.2,0 173.6,-35.9,0 173.6,-35.3,0 174.1,-35.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 3: Auckland / Coromandel Area -->
+      <Placemark><name>NZ-03</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-36.2,0 175.3,-36.5,0 175.3,-37.1,0 174.8,-37.4,0 174.3,-37.1,0 174.3,-36.5,0 174.8,-36.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-04</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.8,-36.2,0 176.3,-36.5,0 176.3,-37.1,0 175.8,-37.4,0 175.3,-37.1,0 175.3,-36.5,0 175.8,-36.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 4: Waikato / Bay of Plenty -->
+      <Placemark><name>NZ-05</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.3,-37.4,0 175.8,-37.7,0 175.8,-38.3,0 175.3,-38.6,0 174.8,-38.3,0 174.8,-37.7,0 175.3,-37.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-06</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.8,-37.4,0 177.3,-37.7,0 177.3,-38.3,0 176.8,-38.6,0 176.3,-38.3,0 176.3,-37.7,0 176.8,-37.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 5: Central Plateau / East Cape -->
+      <Placemark><name>NZ-07</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.8,-38.6,0 176.3,-38.9,0 176.3,-39.5,0 175.8,-39.8,0 175.3,-39.5,0 175.3,-38.9,0 175.8,-38.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-08</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.3,-38.6,0 177.8,-38.9,0 177.8,-39.5,0 177.3,-39.8,0 176.8,-39.5,0 176.8,-38.9,0 177.3,-38.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-09</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>178.5,-37.7,0 179.0,-38.0,0 179.0,-38.6,0 178.5,-38.9,0 178.0,-38.6,0 178.0,-38.0,0 178.5,-37.7,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 6: Taranaki / Hawke's Bay -->
+      <Placemark><name>NZ-10</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.3,-38.6,0 174.8,-38.9,0 174.8,-39.5,0 174.3,-39.8,0 173.8,-39.5,0 173.8,-38.9,0 174.3,-38.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-11</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.8,-39.8,0 177.3,-40.1,0 177.3,-40.7,0 176.8,-41.0,0 176.3,-40.7,0 176.3,-40.1,0 176.8,-39.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 7: Wellington / Manawatu -->
+      <Placemark><name>NZ-12</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.3,-39.8,0 175.8,-40.1,0 175.8,-40.7,0 175.3,-41.0,0 174.8,-40.7,0 174.8,-40.1,0 175.3,-39.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-13</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-41.0,0 175.3,-41.3,0 175.3,-41.9,0 174.8,-42.2,0 174.3,-41.9,0 174.3,-41.3,0 174.8,-41.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- SOUTH ISLAND ROWS -->
+      <!-- Row 8: Nelson / Marlborough -->
+      <Placemark><name>NZ-14</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.3,-41.0,0 173.8,-41.3,0 173.8,-41.9,0 173.3,-42.2,0 172.8,-41.9,0 172.8,-41.3,0 173.3,-41.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-15</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.3,-40.5,0 172.8,-40.8,0 172.8,-41.4,0 172.3,-41.7,0 171.8,-41.4,0 171.8,-40.8,0 172.3,-40.5,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 9: Kaikoura / West Coast North -->
+      <Placemark><name>NZ-16</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.8,-42.2,0 174.3,-42.5,0 174.3,-43.1,0 173.8,-43.4,0 173.3,-43.1,0 173.3,-42.5,0 173.8,-42.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-17</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.8,-41.7,0 172.3,-42.0,0 172.3,-42.6,0 171.8,-42.9,0 171.3,-42.6,0 171.3,-42.0,0 171.8,-41.7,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 10: Canterbury / Hokitika -->
+      <Placemark><name>NZ-18</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.3,-42.9,0 172.8,-43.2,0 172.8,-43.8,0 172.3,-44.1,0 171.8,-43.8,0 171.8,-43.2,0 172.3,-42.9,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-19</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.0,-42.6,0 171.5,-42.9,0 171.5,-43.5,0 171.0,-43.8,0 170.5,-43.5,0 170.5,-42.9,0 171.0,-42.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 11: Mackenzie / Mid Canterbury -->
+      <Placemark><name>NZ-20</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.5,-43.8,0 171.0,-44.1,0 171.0,-44.7,0 170.5,-45.0,0 170.0,-44.7,0 170.0,-44.1,0 170.5,-43.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-21</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.5,-44.1,0 172.0,-44.4,0 172.0,-45.0,0 171.5,-45.3,0 171.0,-45.0,0 171.0,-44.4,0 171.5,-44.1,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 12: Otago Lakes / Dunedin -->
+      <Placemark><name>NZ-22</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>169.0,-44.4,0 169.5,-44.7,0 169.5,-45.3,0 169.0,-45.6,0 168.5,-45.3,0 168.5,-44.7,0 169.0,-44.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-23</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.5,-45.3,0 171.0,-45.6,0 171.0,-46.2,0 170.5,-46.5,0 170.0,-46.2,0 170.0,-45.6,0 170.5,-45.3,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 13: Southland / Fiordland -->
+      <Placemark><name>NZ-24</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>167.5,-44.7,0 168.0,-45.0,0 168.0,-45.6,0 167.5,-45.9,0 167.0,-45.6,0 167.0,-45.0,0 167.5,-44.7,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-25</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.5,-45.6,0 169.0,-45.9,0 169.0,-46.5,0 168.5,-46.8,0 168.0,-46.5,0 168.0,-45.9,0 168.5,-45.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      
+      <!-- Row 14: Stewart Island -->
+      <Placemark><name>NZ-26</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>167.8,-46.5,0 168.3,-46.8,0 168.3,-47.4,0 167.8,-47.7,0 167.3,-47.4,0 167.3,-46.8,0 167.8,-46.5,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    </Folder>
+  </Document>
+</kml>

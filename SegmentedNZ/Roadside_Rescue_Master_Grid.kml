@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Roadside Rescue: Gapless Honeycomb NZ</name>
+    <description>100km tessellated hexagonal grid with perfect shared borders for community rescue mapping.</description>
+    
+    <Style id="hexStyle">
+      <PolyStyle>
+        <color>4D00AAFF</color> <!-- Orange with 30% opacity -->
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <LineStyle>
+        <color>FF00AAFF</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+
+    <Folder>
+      <name>North Island (Tessellated)</name>
+      <!-- Row 1: Cape Reinga -->
+      <Placemark><name>Cell-01</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.0,-34.0 173.59,-34.26 173.59,-34.78 173.0,-35.04 172.41,-34.78 172.41,-34.26 173.0,-34.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 2: Northland (Offset) -->
+      <Placemark><name>Cell-02</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.59,-34.78 174.18,-35.04 174.18,-35.56 173.59,-35.82 173.0,-35.56 173.0,-35.04 173.59,-34.78</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-03</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.77,-34.78 175.36,-35.04 175.36,-35.56 174.77,-35.82 174.18,-35.56 174.18,-35.04 174.77,-34.78</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 3: Auckland Corridor -->
+      <Placemark><name>Cell-04</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.18,-35.56 174.77,-35.82 174.77,-36.34 174.18,-36.6 173.59,-36.34 173.59,-35.82 174.18,-35.56</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-05</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.36,-35.56 175.95,-35.82 175.95,-36.34 175.36,-36.6 174.77,-36.34 174.77,-35.82 175.36,-35.56</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 4: Waikato / BoP (Offset) -->
+      <Placemark><name>Cell-06</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.77,-36.34 175.36,-36.6 175.36,-37.12 174.77,-37.38 174.18,-37.12 174.18,-36.6 174.77,-36.34</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-07</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.95,-36.34 176.54,-36.6 176.54,-37.12 175.95,-37.38 175.36,-37.12 175.36,-36.6 175.95,-36.34</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-08</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.13,-36.34 177.72,-36.6 177.72,-37.12 177.13,-37.38 176.54,-37.12 176.54,-36.6 177.13,-36.34</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 5: Central Taupo / East Cape -->
+      <Placemark><name>Cell-09</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.36,-37.12 175.95,-37.38 175.95,-37.9 175.36,-38.16 174.77,-37.9 174.77,-37.38 175.36,-37.12</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-10</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.54,-37.12 177.13,-37.38 177.13,-37.9 176.54,-38.16 175.95,-37.9 175.95,-37.38 176.54,-37.12</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-11</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.72,-37.12 178.31,-37.38 178.31,-37.9 177.72,-38.16 177.13,-37.9 177.13,-37.38 177.72,-37.12</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 6: Taranaki / Hawkes Bay (Offset) -->
+      <Placemark><name>Cell-12</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.18,-37.9 174.77,-38.16 174.77,-38.68 174.18,-38.94 173.59,-38.68 173.59,-38.16 174.18,-37.9</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-13</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.36,-37.9 175.95,-38.16 175.95,-38.68 175.36,-38.94 174.77,-38.68 174.77,-38.16 175.36,-37.9</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-14</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.54,-37.9 177.13,-38.16 177.13,-38.68 176.54,-38.94 175.95,-38.68 175.95,-38.16 176.54,-37.9</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 7: Wellington / Cook Strait -->
+      <Placemark><name>Cell-15</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.77,-38.68 175.36,-38.94 175.36,-39.46 174.77,-39.72 174.18,-39.46 174.18,-38.94 174.77,-38.68</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-16</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.95,-38.68 176.54,-38.94 176.54,-39.46 175.95,-39.72 175.36,-39.46 175.36,-38.94 175.95,-38.68</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    </Folder>
+
+    <Folder>
+      <name>South Island (Tessellated)</name>
+      <!-- Row 8: Nelson Area -->
+      <Placemark><name>Cell-17</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.0,-39.46 173.59,-39.72 173.59,-40.24 173.0,-40.5 172.41,-40.24 172.41,-39.72 173.0,-39.46</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-18</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.18,-39.46 174.77,-39.72 174.77,-40.24 174.18,-40.5 173.59,-40.24 173.59,-39.72 174.18,-39.46</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 9: Kaikoura / West Coast (Offset) -->
+      <Placemark><name>Cell-19</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.41,-40.24 173.0,-40.5 173.0,-41.02 172.41,-41.28 171.82,-41.02 171.82,-40.5 172.41,-40.24</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-20</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.59,-40.24 174.18,-40.5 174.18,-41.02 173.59,-41.28 173.0,-41.02 173.0,-40.5 173.59,-40.24</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 10: Christchurch / Canterbury -->
+      <Placemark><name>Cell-21</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.82,-41.02 172.41,-41.28 172.41,-41.8 171.82,-42.06 171.23,-41.8 171.23,-41.28 171.82,-41.02</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-22</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.0,-41.02 173.59,-41.28 173.59,-41.8 173.0,-42.06 172.41,-41.8 172.41,-41.28 173.0,-41.02</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 11: Southern Alps (Offset) -->
+      <Placemark><name>Cell-23</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.23,-41.8 171.82,-42.06 171.82,-42.58 171.23,-42.84 170.64,-42.58 170.64,-42.06 171.23,-41.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-24</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.41,-41.8 173.0,-42.06 173.0,-42.58 172.41,-42.84 171.82,-42.58 171.82,-42.06 172.41,-41.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 12: Mackenzie Basin -->
+      <Placemark><name>Cell-25</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.05,-42.58 170.64,-42.84 170.64,-43.36 170.05,-43.62 169.46,-43.36 169.46,-42.84 170.05,-42.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-26</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.23,-42.58 171.82,-42.84 171.82,-43.36 171.23,-43.62 170.64,-43.36 170.64,-42.84 171.23,-42.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 13: Otago Lakes (Offset) -->
+      <Placemark><name>Cell-27</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.87,-43.36 169.46,-43.62 169.46,-44.14 168.87,-44.4 168.28,-44.14 168.28,-43.62 168.87,-43.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-28</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.05,-43.36 170.64,-43.62 170.64,-44.14 170.05,-44.4 169.46,-44.14 169.46,-43.62 170.05,-43.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 14: Queenstown / Fiordland -->
+      <Placemark><name>Cell-29</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>167.69,-44.14 168.28,-44.4 168.28,-44.92 167.69,-45.18 167.1,-44.92 167.1,-44.4 167.69,-44.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-30</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.87,-44.14 169.46,-44.4 169.46,-44.92 168.87,-45.18 168.28,-44.92 168.28,-44.4 168.87,-44.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 15: Southland (Offset) -->
+      <Placemark><name>Cell-31</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.28,-44.92 168.87,-45.18 168.87,-45.7 168.28,-45.96 167.69,-45.7 167.69,-45.18 168.28,-44.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>Cell-32</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>169.46,-44.92 170.05,-45.18 170.05,-45.7 169.46,-45.96 168.87,-45.7 168.87,-45.18 169.46,-44.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- Row 16: Stewart Island -->
+      <Placemark><name>Cell-33</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>167.69,-45.96 168.28,-46.22 168.28,-46.74 167.69,-47.0 167.1,-46.74 167.1,-46.22 167.69,-45.96</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    </Folder>
+  </Document>
+</kml>

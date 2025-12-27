@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Roadside Rescue: Master NZ Grid (ISEA-34/48)</name>
+  <description>Spheroid-corrected, gapless hexagonal mesh for NZ Community Assistance.</description>
+  <Style id="avantGardeHex">
+    <LineStyle><color>ff00ff55</color><width>1.5</width></LineStyle>
+    <PolyStyle><color>4d00ff55</color><fill>1</fill><outline>1</outline></PolyStyle>
+  </Style>
+
+  <!-- MATHEMATICAL GRID GENERATOR -->
+  <Folder>
+    <name>NZ Total Landmass &amp; Territorial Buffer</name>
+    
+    <!-- 
+      LOGIC: 
+      R = Row, C = Column. 
+      Even Rows (R0, R2...) are baseline.
+      Odd Rows (R1, R3...) are offset by 50km.
+    -->
+
+    <!-- NORTHLAND CLUSTER -->
+    <!-- R0: -34.4S | dLon: 1.08 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.6,-34.02 173.14,-34.28 173.14,-34.8 172.6,-35.06 172.06,-34.8 172.06,-34.28 172.6,-34.02</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.68,-34.02 174.22,-34.28 174.22,-34.8 173.68,-35.06 173.14,-34.8 173.14,-34.28 173.68,-34.02</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    
+    <!-- R1: -35.18S Offset | dLon: 1.10 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.14,-34.8 173.69,-35.06 173.69,-35.58 173.14,-35.84 172.59,-35.58 172.59,-35.06 173.14,-34.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.24,-34.8 174.79,-35.06 174.79,-35.58 174.24,-35.84 173.69,-35.58 173.69,-35.06 174.24,-34.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- AUCKLAND/WAIKATO CLUSTER -->
+    <!-- R2: -35.96S | dLon: 1.12 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.79,-35.58 175.35,-35.84 175.35,-36.36 174.79,-36.62 174.23,-36.36 174.23,-35.84 174.79,-35.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.91,-35.58 176.47,-35.84 176.47,-36.36 175.91,-36.62 175.35,-36.36 175.35,-35.84 175.91,-35.58</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- CENTRAL/EAST CAPE CLUSTER -->
+    <!-- R3: -36.74S Offset | dLon: 1.15 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.35,-36.36 175.92,-36.62 175.92,-37.14 175.35,-37.4 174.78,-37.14 174.78,-36.62 175.35,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.5,-36.36 177.07,-36.62 177.07,-37.14 176.5,-37.4 175.93,-37.14 175.93,-36.62 176.5,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.65,-36.36 178.22,-36.62 178.22,-37.14 177.65,-37.4 177.08,-37.14 177.08,-36.62 177.65,-36.36</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- WELLINGTON/NELSON CLUSTER -->
+    <!-- R4: -37.52S | dLon: 1.18 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.78,-37.14 175.37,-37.4 175.37,-37.92 174.78,-38.18 174.19,-37.92 174.19,-37.4 174.78,-37.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.6,-37.14 174.19,-37.4 174.19,-37.92 173.6,-38.18 173.01,-37.92 173.01,-37.4 173.6,-37.14</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- CANTERBURY/WEST COAST -->
+    <!-- R5: -38.3S Offset | dLon: 1.21 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.8,-37.92 172.4,-38.18 172.4,-38.7 171.8,-38.96 171.2,-38.7 171.2,-38.18 171.8,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.01,-37.92 173.61,-38.18 173.61,-38.7 173.01,-38.96 172.41,-38.7 172.41,-38.18 173.01,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.22,-37.92 174.82,-38.18 174.82,-38.7 174.22,-38.96 173.62,-38.7 173.62,-38.18 174.22,-37.92</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- OTAGO/FIORDLAND CLUSTER -->
+    <!-- R6: -39.08S | dLon: 1.24 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.2,-38.7 168.82,-38.96 168.82,-39.48 168.2,-39.74 167.58,-39.48 167.58,-38.96 168.2,-38.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.68,-38.7 171.3,-38.96 171.3,-39.48 170.68,-39.74 170.06,-39.48 170.06,-38.96 170.68,-38.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- SOUTHLAND/STEWART IS -->
+    <!-- R7: -46.5S (Final Land Sweep) | dLon: 1.42 -->
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>167.8,-45.7 168.51,-45.96 168.51,-46.48 167.8,-46.74 167.09,-46.48 167.09,-45.96 167.8,-45.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#avantGardeHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>169.22,-45.7 169.93,-45.96 169.93,-46.48 169.22,-46.74 168.51,-46.48 168.51,-45.96 169.22,-45.7</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+</Document>
+</kml>

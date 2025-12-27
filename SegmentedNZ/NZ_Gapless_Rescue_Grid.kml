@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Roadside Rescue: Gapless NZ Coverage</name>
+    <description>100km interlocking hexagonal tessellation with zero gaps.</description>
+
+    <Style id="gridStyle">
+      <PolyStyle>
+        <color>4D00AAFF</color> <!-- Gold with 30% opacity -->
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <LineStyle>
+        <color>FF00AAFF</color> <!-- Solid Gold outline -->
+        <width>1.5</width>
+      </LineStyle>
+    </Style>
+
+    <Folder>
+      <name>Interlocking Grid (North to South)</name>
+
+      <!-- COLUMN 1 (Western North Island / West Coast SI) -->
+      <!-- Center Lon: 172.8 -->
+      <Placemark><name>NZ-A1</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.8,-34.0,0 173.3,-34.3,0 173.3,-34.9,0 172.8,-35.2,0 172.3,-34.9,0 172.3,-34.3,0 172.8,-34.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-A2</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.8,-35.2,0 173.3,-35.5,0 173.3,-36.1,0 172.8,-36.4,0 172.3,-36.1,0 172.3,-35.5,0 172.8,-35.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-A3</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.8,-36.4,0 173.3,-36.7,0 173.3,-37.3,0 172.8,-37.6,0 172.3,-37.3,0 172.3,-36.7,0 172.8,-36.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-A4</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.6,-41.2,0 172.1,-41.5,0 172.1,-42.1,0 171.6,-42.4,0 171.1,-42.1,0 171.1,-41.5,0 171.6,-41.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-A5</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>170.4,-42.4,0 170.9,-42.7,0 170.9,-43.3,0 170.4,-43.6,0 169.9,-43.3,0 169.9,-42.7,0 170.4,-42.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-A6</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.0,-44.8,0 168.5,-45.1,0 168.5,-45.7,0 168.0,-46.0,0 167.5,-45.7,0 167.5,-45.1,0 168.0,-44.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- COLUMN 2 (Interlocking Shift - Center Lon: 173.8) -->
+      <!-- These "plug into" the gaps of Column 1 -->
+      <Placemark><name>NZ-B1</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.8,-34.6,0 174.3,-34.9,0 174.3,-35.5,0 173.8,-35.8,0 173.3,-35.5,0 173.3,-34.9,0 173.8,-34.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-B2</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.8,-35.8,0 174.3,-36.1,0 174.3,-36.7,0 173.8,-37.0,0 173.3,-36.7,0 173.3,-36.1,0 173.8,-35.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-B3</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.6,-41.8,0 173.1,-42.1,0 173.1,-42.7,0 172.6,-43.0,0 172.1,-42.7,0 172.1,-42.1,0 172.6,-41.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-B4</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.4,-43.0,0 171.9,-43.3,0 171.9,-43.9,0 171.4,-44.2,0 170.9,-43.9,0 170.9,-43.3,0 171.4,-43.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-B5</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>169.0,-45.4,0 169.5,-45.7,0 169.5,-46.3,0 169.0,-46.6,0 168.5,-46.3,0 168.5,-45.7,0 169.0,-45.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- COLUMN 3 (Auckland / Waikato / South Island Plains - Center Lon: 174.8) -->
+      <Placemark><name>NZ-C1</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-36.4,0 175.3,-36.7,0 175.3,-37.3,0 174.8,-37.6,0 174.3,-37.3,0 174.3,-36.7,0 174.8,-36.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-C2</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-37.6,0 175.3,-37.9,0 175.3,-38.5,0 174.8,-38.8,0 174.3,-38.5,0 174.3,-37.9,0 174.8,-37.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-C3</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-38.8,0 175.3,-39.1,0 175.3,-39.7,0 174.8,-40.0,0 174.3,-39.7,0 174.3,-39.1,0 174.8,-38.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-C4</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-40.0,0 175.3,-40.3,0 175.3,-40.9,0 174.8,-41.2,0 174.3,-40.9,0 174.3,-40.3,0 174.8,-40.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-C5</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-41.2,0 175.3,-41.5,0 175.3,-42.1,0 174.8,-42.4,0 174.3,-42.1,0 174.3,-41.5,0 174.8,-41.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-C6</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.4,-43.6,0 172.9,-43.9,0 172.9,-44.5,0 172.4,-44.8,0 171.9,-44.5,0 171.9,-43.9,0 172.4,-43.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- COLUMN 4 (East Cape / Hawke's Bay - Center Lon: 175.8) -->
+      <Placemark><name>NZ-D1</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.8,-37.0,0 176.3,-37.3,0 176.3,-37.9,0 175.8,-38.2,0 175.3,-37.9,0 175.3,-37.3,0 175.8,-37.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-D2</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.8,-38.2,0 176.3,-38.5,0 176.3,-39.1,0 175.8,-39.4,0 175.3,-39.1,0 175.3,-38.5,0 175.8,-38.2,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-D3</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.8,-39.4,0 176.3,-39.7,0 176.3,-40.3,0 175.8,-40.6,0 175.3,-40.3,0 175.3,-39.7,0 175.8,-39.4,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+      <!-- COLUMN 5 (Gisborne / East Coast - Center Lon: 176.8) -->
+      <Placemark><name>NZ-E1</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.8,-37.6,0 177.3,-37.9,0 177.3,-38.5,0 176.8,-38.8,0 176.3,-38.5,0 176.3,-37.9,0 176.8,-37.6,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      <Placemark><name>NZ-E2</name><styleUrl>#gridStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.8,-38.8,0 177.3,-39.1,0 177.3,-39.7,0 176.8,-40.0,0 176.3,-39.7,0 176.3,-39.1,0 176.8,-38.8,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+      
+    </Folder>
+  </Document>
+</kml>

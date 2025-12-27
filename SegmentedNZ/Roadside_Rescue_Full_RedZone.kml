@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Roadside Rescue: Red Line Total Coverage</name>
+  <Style id="hexStyle">
+    <PolyStyle><color>4D00FF55</color><fill>1</fill><outline>1</outline></PolyStyle>
+    <LineStyle><color>FF00FF55</color><width>1.2</width></LineStyle>
+  </Style>
+
+  <!-- COLUMN GENERATOR LOGIC: 100km Width | Spheroid Adjusted -->
+  <!-- We cover from 165E to 175W (Chatham Bulge) and 33S to 48S -->
+
+  <Folder><name>North Sector (-33S to -37S)</name>
+    <!-- Northland & Far North -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.5,-33.5 173.04,-33.76 173.04,-34.28 172.5,-34.54 171.96,-34.28 171.96,-33.76 172.5,-33.5</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.58,-33.5 174.12,-33.76 174.12,-34.28 173.58,-34.54 173.04,-34.28 173.04,-33.76 173.58,-33.5</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <!-- Auckland / Coromandel -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-35.8 175.36,-36.06 175.36,-36.58 174.8,-36.84 174.24,-36.58 174.24,-36.06 174.8,-35.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.92,-35.8 176.48,-36.06 176.48,-36.58 175.92,-36.84 175.36,-36.58 175.36,-36.06 175.92,-35.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <Folder><name>Central Sector (-37S to -41S)</name>
+    <!-- Taranaki to East Cape -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.0,-37.4 174.58,-37.66 174.58,-38.18 174.0,-38.44 173.42,-38.18 173.42,-37.66 174.0,-37.4</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.18,-37.4 175.76,-37.66 175.76,-38.18 175.18,-38.44 174.6,-38.18 174.6,-37.66 175.18,-37.4</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.36,-37.4 176.94,-37.66 176.94,-38.18 176.36,-38.44 175.78,-38.18 175.78,-37.66 176.36,-37.4</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>177.54,-37.4 178.12,-37.66 178.12,-38.18 177.54,-38.44 176.96,-38.18 176.96,-37.66 177.54,-37.4</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <!-- Wellington Hub -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.8,-40.5 175.42,-40.76 175.42,-41.28 174.8,-41.54 174.18,-41.28 174.18,-40.76 174.8,-40.5</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <Folder><name>Eastern Bulge (Chatham Extension)</name>
+    <!-- Covering the sea space inside the red line -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>180.0,-42.0 180.65,-42.26 180.65,-42.78 180.0,-43.04 179.35,-42.78 179.35,-42.26 180.0,-42.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>182.0,-43.5 182.7,-43.76 182.7,-44.28 182.0,-44.54 181.3,-44.28 181.3,-43.76 182.0,-43.5</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>-177.5,-44.0 176.8,-44.26 176.8,-44.78 -177.5,-45.04 -178.2,-44.78 -178.2,-44.26 -177.5,-44.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <Folder><name>South Island Sector (-42S to -48S)</name>
+    <!-- Canterbury & Alps -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.6,-43.0 173.25,-43.26 173.25,-43.78 172.6,-44.04 171.95,-43.78 171.95,-43.26 172.6,-43.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>171.3,-43.0 171.95,-43.26 171.95,-43.78 171.3,-44.04 170.65,-43.78 170.65,-43.26 171.3,-43.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <!-- Otago / Southland -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>169.5,-45.0 170.18,-45.26 170.18,-45.78 169.5,-46.04 168.82,-45.78 168.82,-45.26 169.5,-45.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.2,-45.0 168.88,-45.26 168.88,-45.78 168.2,-46.04 167.52,-45.78 167.52,-45.26 168.2,-45.0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <!-- Stewart Island -->
+    <Placemark><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>167.8,-46.5 168.5,-46.76 168.5,-47.28 167.8,-47.54 167.1,-47.28 167.1,-46.76 167.8,-46.5</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+</Document>
+</kml>

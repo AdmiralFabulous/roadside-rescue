@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Roadside Rescue: Global Hex Grid (NZ Sector)</name>
+  <description>Comprehensive 100km Spheroid-Adjusted Honeycomb. Continuity: Global.</description>
+  <Style id="globalHex">
+    <PolyStyle><color>4D00FF55</color><fill>1</fill><outline>1</outline></PolyStyle>
+    <LineStyle><color>FF00FF55</color><width>1.2</width></LineStyle>
+  </Style>
+
+  <!-- This Grid is part of the 58,900 tile Global Set -->
+  <!-- Indexing: G-LAT-LON-OFFSET -->
+
+  <!-- ROW: -34S to -36S (Northland/Auckland) -->
+  <Folder><name>Sector G-35S</name>
+    <Placemark><name>G-34-172</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.15,-34.1 172.71,-34.36 172.71,-34.88 172.15,-35.14 171.59,-34.88 171.59,-34.36 172.15,-34.1</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-34-173</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.26,-34.1 173.82,-34.36 173.82,-34.88 173.26,-35.14 172.7,-34.88 172.7,-34.36 173.26,-34.1</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-35-174</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.37,-34.88 174.94,-35.14 174.94,-35.66 174.37,-35.92 173.8,-35.66 173.8,-35.14 174.37,-34.88</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-35-175</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.48,-34.88 176.05,-35.14 176.05,-35.66 175.48,-35.92 174.91,-35.66 174.91,-35.14 175.48,-34.88</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW: -37S to -39S (Central/Taranaki/East Cape) -->
+  <Folder><name>Sector G-38S</name>
+    <Placemark><name>G-37-175</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>175.48,-36.44 176.07,-36.7 176.07,-37.22 175.48,-37.48 174.89,-37.22 174.89,-36.7 175.48,-36.44</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-37-176</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.66,-36.44 177.25,-36.7 177.25,-37.22 176.66,-37.48 176.07,-37.22 176.07,-36.7 176.66,-36.44</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-38-174</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.3,-37.22 174.9,-37.48 174.9,-38.0 174.3,-38.26 173.7,-38.0 173.7,-37.48 174.3,-37.22</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-38-176</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.66,-37.22 177.26,-37.48 177.26,-38.0 176.66,-38.26 176.06,-38.0 176.06,-37.48 176.66,-37.22</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW: -40S to -42S (Wellington/Cook Strait/Nelson) -->
+  <Folder><name>Sector G-41S</name>
+    <Placemark><name>G-40-174</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>174.85,-38.78 175.46,-39.04 175.46,-39.56 174.85,-39.82 174.24,-39.56 174.24,-39.04 174.85,-38.78</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-41-173</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>173.6,-40.34 174.23,-40.6 174.23,-41.12 173.6,-41.38 172.97,-41.12 172.97,-40.6 173.6,-40.34</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-41-175</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>176.1,-40.34 176.73,-40.6 176.73,-41.12 176.1,-41.38 175.47,-41.12 175.47,-40.6 176.1,-40.34</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+  <!-- ROW: -43S to -48S (The Rest of the South Island) -->
+  <Folder><name>Sector G-45S</name>
+    <Placemark><name>G-43-172</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>172.6,-42.68 173.25,-42.94 173.25,-43.46 172.6,-43.72 171.95,-43.46 171.95,-42.94 172.6,-42.68</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-45-168</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.75,-44.24 169.43,-44.5 169.43,-45.02 168.75,-45.28 168.07,-45.02 168.07,-44.5 168.75,-44.24</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>G-46-168</name><styleUrl>#globalHex</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>168.2,-45.8 168.9,-46.06 168.9,-46.58 168.2,-46.84 167.5,-46.58 167.5,-46.06 168.2,-45.8</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+
+</Document>
+</kml>

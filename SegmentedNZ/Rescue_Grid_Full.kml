@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Roadside Rescue: Gapless NZ Coverage</name>
+    <Style id="hexStyle">
+      <PolyStyle><color>4D00AAFF</color><fill>1</fill><outline>1</outline></PolyStyle>
+      <LineStyle><color>FF00AAFF</color><width>2</width></LineStyle>
+    </Style>
+
+    <!-- ROW 1 -->
+    <Placemark><name>R1-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    172.7,-34.0 173.2,-34.3 173.2,-34.8 172.7,-35.1 172.2,-34.8 172.2,-34.3 172.7,-34.0
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 2 (Shifted East) -->
+    <Placemark><name>R2-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    173.3,-34.8 173.8,-35.1 173.8,-35.6 173.3,-35.9 172.8,-35.6 172.8,-35.1 173.3,-34.8
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R2-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    174.5,-34.8 175.0,-35.1 175.0,-35.6 174.5,-35.9 174.0,-35.6 174.0,-35.1 174.5,-34.8
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 3 (Auckland Corridor) -->
+    <Placemark><name>R3-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    174.2,-35.6 174.7,-35.9 174.7,-36.4 174.2,-36.7 173.7,-36.4 173.7,-35.9 174.2,-35.6
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R3-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    175.4,-35.6 175.9,-35.9 175.9,-36.4 175.4,-36.7 174.9,-36.4 174.9,-35.9 175.4,-35.6
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 4 (Waikato / BoP) -->
+    <Placemark><name>R4-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    174.8,-36.4 175.3,-36.7 175.3,-37.2 174.8,-37.5 174.3,-37.2 174.3,-36.7 174.8,-36.4
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R4-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    176.0,-36.4 176.5,-36.7 176.5,-37.2 176.0,-37.5 175.5,-37.2 175.5,-36.7 176.0,-36.4
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R4-C3</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    177.2,-36.4 177.7,-36.7 177.7,-37.2 177.2,-37.5 176.7,-37.2 166.7,-36.7 177.2,-36.4
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 5 (Central North Island) -->
+    <Placemark><name>R5-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    175.4,-37.2 175.9,-37.5 175.9,-38.0 175.4,-38.3 174.9,-38.0 174.9,-37.5 175.4,-37.2
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R5-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    176.6,-37.2 177.1,-37.5 177.1,-38.0 176.6,-38.3 176.1,-38.0 176.1,-37.5 176.6,-37.2
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R5-C3</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    177.8,-37.2 178.3,-37.5 178.3,-38.0 177.8,-38.3 177.3,-38.0 177.3,-37.5 177.8,-37.2
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 6 (Taranaki to Hawkes Bay) -->
+    <Placemark><name>R6-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    174.3,-38.0 174.8,-38.3 174.8,-38.8 174.3,-39.1 173.8,-38.8 173.8,-38.3 174.3,-38.0
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R6-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    175.5,-38.0 176.0,-38.3 176.0,-38.8 175.5,-39.1 175.0,-38.8 175.0,-38.3 175.5,-38.0
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R6-C3</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    176.7,-38.0 177.2,-38.3 177.2,-38.8 176.7,-39.1 176.2,-38.8 176.2,-38.3 176.7,-38.0
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 7 (Wellington/Nelson Gap) -->
+    <Placemark><name>R7-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    174.8,-38.8 175.3,-39.1 175.3,-39.6 174.8,-39.9 174.3,-39.6 174.3,-39.1 174.8,-38.8
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R7-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    173.0,-40.5 173.5,-40.8 173.5,-41.3 173.0,-41.6 172.5,-41.3 172.5,-40.8 173.0,-40.5
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 8 (South Island North) -->
+    <Placemark><name>R8-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    172.4,-41.6 172.9,-41.9 172.9,-42.4 172.4,-42.7 171.9,-42.4 171.9,-41.9 172.4,-41.6
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R8-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    173.6,-41.6 174.1,-41.9 174.1,-42.4 173.6,-42.7 173.1,-42.4 173.1,-41.9 173.6,-41.6
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 9 (Canterbury / West Coast) -->
+    <Placemark><name>R9-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    171.8,-42.4 172.3,-42.7 172.3,-43.2 171.8,-43.5 171.3,-43.2 171.3,-42.7 171.8,-42.4
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R9-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    173.0,-42.4 173.5,-42.7 173.5,-43.2 173.0,-43.5 172.5,-43.2 172.5,-42.7 173.0,-42.4
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 10 (High Alps / South Canterbury) -->
+    <Placemark><name>R10-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    171.2,-43.2 171.7,-43.5 171.7,-44.0 171.2,-44.3 170.7,-44.0 170.7,-43.5 171.2,-43.2
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R10-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    172.4,-43.2 172.9,-43.5 172.9,-44.0 172.4,-44.3 171.9,-44.0 171.9,-43.5 172.4,-43.2
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 11 (Wanaka / Otago) -->
+    <Placemark><name>R11-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    169.4,-44.0 169.9,-44.3 169.9,-44.8 169.4,-45.1 168.9,-44.8 168.9,-44.3 169.4,-44.0
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R11-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    170.6,-44.0 171.1,-44.3 171.1,-44.8 170.6,-45.1 170.1,-44.8 170.1,-44.3 170.6,-44.0
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 12 (Fiordland / Dunedin) -->
+    <Placemark><name>R12-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    168.2,-44.8 168.7,-45.1 168.7,-45.6 168.2,-45.9 167.7,-45.6 167.7,-45.1 168.2,-44.8
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R12-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    169.4,-44.8 169.9,-45.1 169.9,-45.6 169.4,-45.9 168.9,-45.6 168.9,-45.1 169.4,-44.8
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R12-C3</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    170.6,-44.8 171.1,-45.1 171.1,-45.6 170.6,-45.9 170.1,-45.6 170.1,-45.1 170.6,-44.8
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 13 (Southland) -->
+    <Placemark><name>R13-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    167.6,-45.6 168.1,-45.9 168.1,-46.4 167.6,-46.7 167.1,-46.4 167.1,-45.9 167.6,-45.6
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>R13-C2</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    168.8,-45.6 169.3,-45.9 169.3,-46.4 168.8,-46.7 168.3,-46.4 168.3,-45.9 168.8,-45.6
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+    <!-- ROW 14 (Stewart Island) -->
+    <Placemark><name>R14-C1</name><styleUrl>#hexStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>
+    167.8,-46.7 168.3,-47.0 168.3,-47.5 167.8,-47.8 167.3,-47.5 167.3,-47.0 167.8,-46.7
+    </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+
+  </Document>
+</kml>
